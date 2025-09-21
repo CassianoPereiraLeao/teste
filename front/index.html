@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testando api</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Teste da API</h1>
+    <button id="GetUsers" onclick="getUsers()">Aperta aqui</button>
+
+    <div id="ColocarUsers">
+
+    </div>
+
+    <div>
+        <input type="text" id="pegarUsuario" placeholder="Id">
+        <button type="submit" onclick="getUser()">Enviar</button>
+    </div>
+
+    <div>
+        <input type="text" id="nome" placeholder="Nome Completo">
+        <input type="password" id="password" placeholder="SENHA">
+        <input type="email" id="email" placeholder="EMAIL">
+        <input type="text" id="cnpj" placeholder="CNPJ">
+        <input type="text" id="cep" placeholder="CEP">
+        <input type="tel" id="numeroDoTelefone" placeholder="Telefone">
+        <input type="text" id="numeroDaResidencia" placeholder="Número Da Residência">
+        <input type="text" id="representante" placeholder="Representante">
+        <input type="text" id="descricao" placeholder="descrição">
+        <button type="submit" onclick="createUser()">Enviar</button>
+    </div>
+
+    <div>
+        <input type="email" id="emailLogin" placeholder="EMAIL">
+        <input type="password" id="senhaLogin" placeholder="SENHA">
+        <button type="submit" onclick="login()">Enviar</button>
+    </div>
+
+    <div>
+        <input type="text" id="nomeOng" placeholder="Nome da ONG">
+        <input type="password" id="senhaOng" placeholder="SENHA">
+        <input type="tel" id="telOng" placeholder="Telefone">
+        <button type="submit" onclick="update()">Enviar</button>
+    </div>
+
+    <div>
+        <button onclick="deleted()">APAGAR</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
